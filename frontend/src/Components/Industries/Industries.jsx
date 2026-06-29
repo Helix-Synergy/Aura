@@ -1,5 +1,6 @@
 import React from 'react';
 import { FaIndustry, FaLaptopCode, FaMoneyCheckAlt, FaHeartbeat, FaShoppingCart, FaTruck, FaBolt, FaRocket, FaBriefcase } from "react-icons/fa";
+import SEO from "../SEO";
 
 const industries = [
   {
@@ -52,6 +53,13 @@ const industries = [
 const Industries = () => {
   return (
     <div className="bg-white py-20 px-5 md:px-20 font-sans mt-8">
+      <SEO 
+        title="Industries We Serve | AURA Business Consulting" 
+        description="AURA Business Consulting provides tailored consulting solutions across industries including IT, Finance, Healthcare, Retail, and more."
+        keywords="industry consulting, IT consulting, healthcare consulting, retail consulting, financial services consulting, logistics consulting"
+        type="website"
+        name="AURA Business Consulting"
+      />
       <h1 className="text-4xl md:text-5xl font-bold text-center mb-12 text-gray-900">
         Industry-Focused Consulting Solutions
       </h1>

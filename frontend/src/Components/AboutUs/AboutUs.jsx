@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
+import SEO from "../SEO";
 
 const AboutUs = () => {
   const navigate = useNavigate();
@@ -9,6 +10,13 @@ const AboutUs = () => {
   };
   return (
     <div className="pt-24 bg-gray-50">
+      <SEO 
+        title="About Us | AURA Business Consulting" 
+        description="Learn more about AURA Business Consulting, a results-driven firm helping organizations navigate complexity and unlock growth."
+        keywords="About AURA Consulting, business consultants, consulting firm profile, management consulting firm, operational excellence"
+        type="website"
+        name="AURA Business Consulting"
+      />
       {/* ================= HERO SECTION ================= */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}

@@ -4,6 +4,7 @@ import ChooseUs from "../Pages/ChooseUs";
 import IndustriesSection from "../Pages/IndustriesSection";
 import ConsultingServices from "../Pages/ConsultingServices";
 import {useNavigate} from "react-router-dom"
+import SEO from "../Components/SEO";
 const Home = () => {
   const navigate=useNavigate()
   const HandleService=()=>{
@@ -11,15 +12,23 @@ navigate("/services")
   }
   return (
     <div className="w-full overflow-hidden">
+      <SEO 
+        title="AURA Business Consulting | Top Management Consulting Firm" 
+        description="A global business advisory firm delivering strategic, operational, financial, and people-focused consulting solutions for sustainable growth."
+        keywords="Top management consulting firm, business strategy consulting, financial advisory services, HR consulting experts, marketing strategy agency, business consulting"
+        type="website"
+        name="AURA Business Consulting"
+      />
       {/* ================= HERO SECTION ================= */}
       <section className="relative h-screen flex items-center justify-center">
-        {/* Background Image */}
-        <img
-          src="/Images/Banner.jpg"
-          alt="AURA Consulting"
-          className="absolute inset-0 w-full h-full object-cover"
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/Images/Banner.webp"
+            alt="Business professionals in modern office"
+            className="w-full h-full object-cover"
           loading="eager"
         />
+        </div>
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/60"></div>

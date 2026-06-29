@@ -13,11 +13,25 @@ const Footer = () => {
   const [visitorCount, setVisitorCount] = useState(1000);
 
   useEffect(() => {
-    const fetchVisitorCount = async () => {
+    const handleVisitorCount = async () => {
       try {
         const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
-        const response = await fetch(`${API_BASE_URL}/api/visitor/increment`, {
-          method: "POST",
+        const hasVisited = localStorage.getItem("hasVisited");
+        
+        let url = `${API_BASE_URL}/api/visitor/increment`;
+        let method = "POST";
+
+        if (hasVisited) {
+          // If already visited, just fetch the current count
+          url = `${API_BASE_URL}/api/visitor/count`;
+          method = "GET";
+        } else {
+          // First time visit, set flag in localStorage
+          localStorage.setItem("hasVisited", "true");
+        }
+
+        const response = await fetch(url, {
+          method: method,
           headers: {
             "Content-Type": "application/json"
           }
@@ -27,10 +41,10 @@ const Footer = () => {
           setVisitorCount(data.count);
         }
       } catch (error) {
-        console.error("Error fetching visitor count:", error);
+        console.error("Error handling visitor count:", error);
       }
     };
-    fetchVisitorCount();
+    handleVisitorCount();
   }, []);
 
   const navLinks = [
@@ -67,9 +81,9 @@ const consultingLinks = [
 
           {/* Brand */}
           <div className="space-y-8 mt-[-33px]">
-            <img
-              src="/Images/Aura.png"
-              alt="Aura Logo"
+              <img
+                src="/Images/Aura.webp"
+                alt="Aura Logo"
               className="w-40"
             />
 

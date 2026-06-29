@@ -135,9 +135,18 @@
   },
 ];
 
+import SEO from "../SEO";
+
 const Services = () => {
   return (
     <div className="pt-0 px-6 max-w-7xl mx-auto">
+      <SEO 
+        title="Consulting Services | AURA Business Consulting" 
+        description="Our consulting services include Management, Strategy, Operations, Financial Advisory, HR, and Marketing to drive sustainable growth."
+        keywords="Management consulting, Operations Consulting, Financial Advisory, HR Consulting, Marketing Consulting, Specialized Consulting services"
+        type="website"
+        name="AURA Business Consulting"
+      />
      
       <h1 className="text-5xl font-extrabold text-center text-gradient-to-r from-blue-600 via-purple-600 to-pink-600 mb-12">
         Our Consulting Services

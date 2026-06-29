@@ -4,6 +4,7 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 // Base URL from Vite environment variable
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
+import SEO from "../SEO";
 
 const ContactUs = () => {
  
@@ -77,6 +78,13 @@ toast.error(message);
 
   return (
     <div className="bg-gray-50 py-16 px-4 mt-12">
+      <SEO 
+        title="Contact Us | AURA Business Consulting" 
+        description="Get in touch with AURA Business Consulting to request a consultation and discuss how our experts can help your business grow."
+        keywords="contact AURA consulting, business consulting consultation, hire business consultant, management consulting contact"
+        type="website"
+        name="AURA Business Consulting"
+      />
        <ToastContainer />
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
         {/* Left Section */}

@@ -1,4 +1,5 @@
 import React from "react";
+import SEO from "../SEO";
 
 const testimonials = [
   {
@@ -30,6 +31,13 @@ const testimonials = [
 const Testimonials = () => {
   return (
     <section className="bg-gray-50 py-16 px-4 mt-8">
+      <SEO 
+        title="Client Testimonials | AURA Business Consulting" 
+        description="Read what our clients say about partnering with AURA Business Consulting for their strategic, operational, and financial needs."
+        keywords="consulting reviews, client testimonials, business consulting success stories, strategy consulting reviews"
+        type="website"
+        name="AURA Business Consulting"
+      />
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-3xl font-bold text-gray-900 mb-4">
           Client Testimonials

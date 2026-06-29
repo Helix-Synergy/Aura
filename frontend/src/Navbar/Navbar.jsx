@@ -17,8 +17,8 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // 🔹 Decide logo based on scroll & route
-  const logoSrc = "/Images/Aura.png";
+  // Choose logo based on transparent/scrolled state
+  const logoSrc = "/Images/Aura.webp";
 
   return (
     <nav

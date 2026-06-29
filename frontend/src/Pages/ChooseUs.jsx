@@ -78,8 +78,8 @@ const ChooseUs = () => {
     {/* RIGHT – IMAGE */}
     <div className="lg:w-1/2 flex justify-center">
       <img
-        src="/Images/ChooseUs.jpg"
-        alt="Why Choose Aura"
+        src="/Images/ChooseUs.webp"
+        alt="Consulting Services"
         className="
           w-full max-w-md rounded-2xl shadow-2xl
           animate-scaleUp
